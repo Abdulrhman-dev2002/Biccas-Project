@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdulrhman | Keshka</title>
+
+  <!-- Talwind CDN-->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- CSS File-->
+  <link rel="stylesheet" href="./style.css">
+
+  <style type="text/tailwindcss">
+    @theme {
+        --color-primary: #54BD95;
+        --color-secondary: #666666;
+        --color-third:#f0f0f0;
+        --color-green: #22c55e;
+    
+      }
+
+   
+    </style>
+</head>
+
+<body>
+
+
+  <!--hero sction-->
+  <main>
+
+    <!-- hero section-->
+    <section class="relative min-h-screen overflow-hidden">
+
+      <div class="absolute -z-10 inset-0">
+        <div class="absolute -top-50 -left-50 w-[600px ] h-[600px] rounded-full bg-primary"></div>
+        <div class="absolute -bottom-50 -right-50 w-[400px ] h-[400px] rounded-full  bg-primary"></div>
+
+      </div>
+
+
+      <!-- header-->
+      <header
+        class="z-10 container mx-auto py-5 flex flex-col md:flex-row items-start  md:items-center justify-bettwen px-5 md:px-0 ">
+        <!--Navebare-->
+        <nav>
+          <div class="flex items-center  justify-bettwen gap-60  md:gap-20 w-full  ">
+
+            <!--logo-->
+            <a href="#" class=" text-primary text-5xl font-bold  ">Biccas</a>
+
+            <!--Linkes-->
+            <ul class="hidden md:flex items-center justify-bettwen gap-5 ">
+              <li><a href="#Home"
+                  class="flex text-secondary/40 font-semibold  hover:text-black  transition-colors ">Home</a></li>
+              <li><a href="#Product"
+                  class="flex text-secondary/40 font-semibold  hover:text-black transition-colors ">Product</a>
+              </li>
+              <li><a href="#FAQ"
+                  class="flex  text-secondary/40 font-semibold  hover:text-black  transition-colors">FAQ</a></li>
+              <li><a href="#Blog"
+                  class="flex text-secondary/40  font-semibold  hover:text-black transition-colors ">Blog</a>
+              </li>
+              <li><a href="#About Us"
+                  class="flex text-secondary/40 font-semibold  hover:text-black w-20 transition-colors ">About Us</a>
+              </li>
+            </ul>
+
+            <!-- btn-->
+            <div class="hidden md:flex items-center text-center  gap-5">
+              <button
+                class="flex text-secondary/40 items-center  font-semibold  hover:text-black hover:underline border-0 p-0  cursor-pointer transition-colors ">Login</button>
+              <button
+                class="flex   text-secondary font-semibold  bg-primary   hover:text-black border border-secondary/15  cursor-pointer   py-2 px-3 rounded-lg   transition-colors">Sign
+                Up</button>
+
+
+            </div>
+
+            <!-- menu btn-->
+            <button id="toggle" class="md:hidden flex cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-menu preview-icon">
+                <path d="M4 5h16" />
+                <path d="M4 12h16" />
+                <path d="M4 19h16" />
+              </svg>
+            </button>
+          </div>
+        </nav>
+        <!--Linkes sm(screen)-->
+        <ul class="flex  flex-col gap-4 md:hidden py-4" id="menuSn">
+          <li><a href="#Home" class=" text-extrabold  ">Home</a></li>
+          <li><a href="#Product" class=" text-extrabold   ">Product</a>
+          </li>
+          <li><a href="#FAQ" class=" text-extrabold ">FAQ</a>
+          </li>
+          <li><a href="#Blog" class=" text-extrabold  ">Blog</a>
+          </li>
+          <li><a href="#About Us" class=" text-extrabold  ">About Us</a>
+          </li>
+        </ul>
+      </header>
+
+      <!-- info hero section -->
+      <div class=" z-10 flex  flex-col md:flex-row gap-20 xl:gap-50 my-10 md:my-20 container mx-auto px-5 md:px-0 ">
+        <div class="flex flex-col items-start text-left  gap-5">
+          <div>
+            <h1 class="text-6xl md:text-5xl font-bold  text-center md:text-start ">We’re here to Increase your
+              Productivity
+            </h1>
+
+            <img src="./icon/Vector 32.svg" class=" mt-3     md:text-start " alt="line-curvet">
+
+          </div>
+
+          <p class="text-md  w-full md:w-96 text-center md:text-start ">
+            Let's make your work more organize and easily using the Taskio Dashboard with many of the latest featuresin
+            managing work every day.
+
+          </p>
+
+          <!--btn-->
+          <div class="flex    flex-row-reverse gap-8 mx-auto md:mx-0 ">
+            <button class="flex  items-center   cursor-pointer gap-2 group">
+
+              <img src="/Biccas_Project/icon/source/Play.svg" alt="">
+
+              <span class="group-hover:underline">View
+                Demo</span>
+
+            </button>
+
+            <button
+              class="flex  text-white hover:text-primary font-semibold  bg-primary hover:bg-transparent rounded-full py-2   hover:text-black border border-secondary/15  cursor-pointer  py-4 px-6">Try
+              free trial</button>
+
+          </div>
+
+
+        </div>
+
+        <!-- image-->
+        <div class="flex ">
+          <img src="./image/Group 138.png" loading="lazy" alt="">
+
+        </div>
+
+      </div>
+
+      <!--Companies-->
+      <div class=" z-10 container mx-auto flex  flex-col items-center px-5 gap-4 md:px-0 my-10">
+        <h2 class="flex text-black font-bold text-4xl text-center">More than 25,000 teams use Collabs</h2>
+        <!-- logo and text-->
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 my-10 gap-10 ">
+          <span class="flex items-center gap-2 py-2"><img src="/Biccas_Project/icon/Group 141 (1).svg"
+              alt="unsplation"></span>
+          <span class="flex items-center gap-2 py-2"><img src="/Biccas_Project/icon/Group 142 (2).svg"
+              alt="notion"></span>
+          <span class="flex items-center gap-2 py-2"><img src="/Biccas_Project/icon/Group 144 (1).svg"
+              alt="intercom"></span>
+          <span class="flex items-center gap-2 py-2"><img src="/Biccas_Project/icon/Group 145 (2).svg"
+              alt="descript"></span>
+          <span class="flex items-center gap-2 py-2"><img src="/Biccas_Project/icon/Group 146 (1).svg"
+              alt="grammary"></span>
+        </div>
+      </div>
+    </section>
+
+
+    <!--Support section-->
+    <section class="flex  flex-col md:flex-row gap-10 bg-[#F9F8FE] py-25 px-5 md-px-0 items-center container mx-auto">
+      <!--left-->
+      <div class="flex flex-col justify-bettwen items-center md:items-start gap-5 w-full  md:w-1/2">
+        <h5 class=" text-5xl font-semibold text-center md:items-start">How we support our pratner all over the world
+        </h5>
+
+        <p class="text-secondary/40 py-5 text-center md:items-start">SaaS become a common delivery model for many
+          business application,
+          including
+          office software, messaging
+          software, payroll processing software, DBMS software, management software</p>
+
+        <div class="flex items-center gap-10">
+          <div class="flex flex-col gap-5">
+            <span><img src="/Biccas_Project/icon/Group 152 (1).svg" alt="start"></span>
+            <span class="text-semibold ">4.9 / 5 rating</span>
+            <span class="text-secondary/40">databricks</span>
+
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <span><img src="/Biccas_Project/icon/Group 152.svg" alt="start"></span>
+            <p>
+              <strong class="text-lg ">4.5</strong>
+              <span class="text-md">/ 5 rating</span>
+
+            </p>
+
+            <p class="text-secondary/40 font-semibold">datebricks</p>
+
+
+          </div>
+        </div>
+
+
+      </div>
+
+      <!-- right-->
+      <div class="grid grid-cols-2 md:grid-cols-1 gap-5 w-full  md:w-1/2">
+        <div class="flex  items-start gap-3">
+          <div class="bg-primary/5 shadow-xl p-3"><img src="/Biccas_Project/icon/activity 1 (1).svg" alt=""></div>
+
+          <div>
+            <h5 class="text-3xl font-bold">Publishing </h5>
+            <p class="text-secondary/45 pt-2">Plan, collaborate, and publishing your contetn that drivees meaningful
+              engagement and growth for
+              your
+              barnd</p>
+          </div>
+
+        </div>
+
+        <div class="flex items-start  gap-3">
+          <div class="bg-primary/5 shadow-xl p-3"><img src="/Biccas_Project/icon/pie-chart 1 (1).svg" alt=""></div>
+
+          <div>
+            <h5 class="text-3xl">Analytics</h5>
+            <p class="text-secondary/45 pt-2">Plan, collaborate, and publishing your contetn that drivees meaningful
+              Analyze your performance and create goegeous report</p>
+          </div>
+
+        </div>
+
+        <div class="flex items-start gap-3">
+          <div class="bg-primary/5 shadow-xl p-2"><img src="/Biccas_Project/icon/Vector.svg" alt=""></div>
+
+          <div>
+            <h5 class="text-3xl">Engagement</h5>
+            <p class="text-secondary/45 pt-2">Quiuckly navigate you anda engage with your adience
+          </div>
+
+        </div>
+
+
+      </div>
+      </div>
+
+    </section>
+
+    <!-- feture & beafit & prices-->
+    <section class="container mx-auto  overflow-hidden">
+      <div class="relative py-25 px-5 md:px-0">
+
+        <!-- background glow-->
+        <div class="absolute -z-10 inset-0">
+          <div class="absolute bottom-10 -right-50 w-[400px ] h-[400px] rounded-full  bg-primary"></div>
+
+        </div>
+
+        <!-- feature-->
+        <div>
+          <!-- head-->
+          <div class="flex flex-col lg:flex-row items-center justify-bettwen gap-5">
+            <h3 class="text-5xl font-semibold w-full lg:w-80 text-center md:start">Our Features you cab get</h3>
+
+            <p class="text-secondary text-lg w-full lg:w-120 text-center md:start ">We offer a variety
+              of interesting features that you can help increase yor productivity at work and manage
+              your projrct esaly</p>
+
+            <button
+              class="w-full  lg:w-auto flex text-center justify-center text-white hover:text-primary font-semibold  bg-primary hover:bg-transparent rounded-full py-2   hover:text-black border border-secondary/15  cursor-pointer  py-4 px-6">
+              Get started</button>
+
+          </div>
+
+          <!--cards-->
+          <div class="flex justify-items-center grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-15 md:gap-5 my-20">
+            <!-- image-->
+            <div class="flex flex-col gap-5 ">
+              <div class="relative  rounded-xl"><img src="/Biccas_Project/image/Frame 247 (1).png" alt=""
+                  class="object-cover mx-auto lg:mx-0"></div>
+              <h6 class="text-3xl font-semibold items-center text-center md:text-start ">Collboration Teams </h6>
+              <p class="text-secondary/40 text-xl w-full lg:w-100 items-center text-center md:text-start">Here you can
+                handle projects together with team
+                virtually</p>
+            </div>
+
+            <div class="flex flex-col gap-5 "><img src="/Biccas_Project/image/Frame 54.png" alt=""
+                class="object-cover mx-auto lg:mx-0">
+              <h5 class="relative  rounded-xl items-center text-center md:text-start">Cloud Storage </h5>
+              <p class="text-secondary/40 text-xl w-full lg:w-100 items-center text-center md:text-start">No nedd to
+                worry about storage because we provide
+                storage up to 2 TB</p>
+            </div>
+
+            <div class="flex flex-col gap-5 "><img src="/Biccas_Project/image/Frame 53 (1).png" alt=""
+                class="object-cover mx-auto lg:mx-0">
+              <h5 class="relative  rounded-xl items-center text-center md:text-start">Daily Analytics </h5>
+              <p class="text-secondary/40 items-center text-center md:text-start">We always provide useful informatin to
+                make it easier for you every day</p>
+            </div>
+
+          </div>
+
+
+          <!--benfite-->
+          <div class=" flex flex-col md:flex-row items-center justify-center  gap-30">
+            <!--left-->
+            <div class="flex flex-col  gap-10">
+              <h3 class="flex items-center text-center md:text-start text-5xl font-semibold">What Benifit Will You Get
+              </h3>
+
+              <ul class="flex flex-col gap-5">
+                <li class="flex items-center gap-3 text-center md:text-start"><img
+                    src="/Biccas_Project/icon/Subtract.svg" alt=""><span> Free
+                    Consulting With Experet Saving
+                    Money</span>
+
+
+                </li>
+
+                <li class="flex items-center gap-3 text-center md:text-start">
+                  <img src="/Biccas_Project/icon/Subtract.svg" alt="">
+
+                  <span>Free
+                    Online Banking</span>
+                </li>
+                <li class="flex items-center gap-3 text-center md:text-start">
+                  <img src="/Biccas_Project/icon/Subtract.svg" alt="">
+                  <span>Free
+                    Investment Report Every Month</span>
+                </li>
+                <li class="flex items-center gap-3 text-center md:text-start">
+                  <img src="/Biccas_Project/icon/Subtract.svg" alt="">
+                  <span>Free
+                    Saving Money For The Future</span>
+
+                </li>
+
+              </ul>
+            </div>
+
+            <!--right-->
+            <div class="flex items-center justify-end ">
+              <img src="/Biccas_Project/image/What Benifit Will You Get.png" alt="Benifit Will You">
+
+
+            </div>
+
+          </div>
+
+          <!-- Price-->
+          <div class=" mt-50 ">
+            <div class="flex flex-col items-center  gap-5">
+              <h3 class=" text-5xl font-semibold  text-center w-full md:w-150">
+                Choose Plan That’s Right For You</h3>
+
+              <p class="text-secondary/40 text-center">Choose plan that works best for you, feel free to contact us</p>
+
+
+            </div>
+
+            <!--btn-->
+            <div class=" rounded-lg bg-white shadow-lg p-2 w-fit mx-auto my-10">
+              <button class=" py-3 px-6   rounded-lg cursor-pointer tab-btn ">
+                Bil Month</button>
+
+              <button class="py-3 px-6  bg-primary  rounded-lg cursor-pointer tab-btn">
+                Bil Year</button>
+            </div>
+
+            <div class=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  gap-5 w-full lg:w-300 mx-auto">
+              <!--card 1-->
+              <div class="p-5 rounded-2xl shadow-lg bg-white">
+                <div class="flex flex-col items-center gap-3">
+                  <h6 class=" text-3xl font-semibold">Free</h6>
+
+                  <p class="text-secondary/40  text-center w-70">Have a go and test your superpowers</p>
+
+
+                  <div class="flex items-start">
+                    <span class="text-secondary/40 text-sm font-semibold">$</span>
+                    <span class="text-5xl font-semibold">0</span>
+
+                  </div>
+                </div>
+
+
+                <ul class="flex flex-col items-start  bg-[#F9FAFB] rounded-xl p-5 my-5 mx-4 gap-5">
+                  <li>
+                    <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                          alt=""></span>Free
+                      2 Users
+                    </p>
+                  </li>
+
+                  <li>
+                    <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                          alt=""></span>Free
+                      2 Files
+                    </p>
+                  </li>
+
+                  <li>
+                    <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                          alt=""></span>Free
+                      Public Share & Comments
+                    </p>
+                  </li>
+
+                  <li>
+                    <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                          alt=""></span>Free
+                      Chat Support
+                    </p>
+
+                  </li>
+
+                  <li>
+                    <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                          alt=""></span>Free
+                      New income apps
+                    </p>
+
+                  </li>
+
+                  <button
+                    class="w-full   flex text-center justify-center text-white hover:text-primary font-semibold  bg-primary hover:bg-primary rounded-full  hover:bg-transparent  hover:text-primary border border-white  hover:border-primary cursor-pointer transition-all  py-4 px-6 shadow-xl">
+                    Get started
+                  </button>
+
+                </ul>
+
+
+              </div>
+
+              <!--card 2-->
+              <div class="p-5 rounded-2xl shadow-lg bg-[#54BD95] relative z-10">
+                <div class="flex flex-col items-center gap-3     ">
+                  <h6 class=" text-3xl font-semibold text-white">pro</h6>
+
+                  <p class="text-white text-secondary/40  text-center w-70">Have a go and test your superpowers</p>
+
+                  <div class="flex items-start">
+                    <span class="text-secondary/40 text-sm font-semibold">$</span>
+                    <span class="text-5xl font-semibold text-white">8</span>
+
+                  </div>
+
+                  <button
+                    class="p-2 bg-[#85DAB9] text-white border border-secondary rounded-xl hover:-translate-y-2 cursor-pointer transition-all">Save
+                    $50 a year
+                  </button>
+
+                  <ul class="flex flex-col items-start  bg-[#F9FAFB] rounded-xl p-5 my-5 mx-4 gap-5">
+                    <li>
+                      <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                            alt=""></span>Free
+                        4 Users
+                      </p>
+                    </li>
+
+                    <li>
+                      <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                            alt=""></span>Free
+                        All apps
+                      </p>
+                    </li>
+
+                    <li>
+                      <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                            alt=""></span>Free
+                        Unlimited editable exports
+                      </p>
+                    </li>
+
+                    <li>
+                      <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                            alt=""></span>Free
+                        Folders and collaboration
+                      </p>
+
+                    </li>
+
+                    <li>
+                      <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                            alt=""></span>
+                        All incoming apps
+                      </p>
+
+                    </li>
+
+                    <button
+                      class="w-full   flex text-center justify-center text-white  hover:text-black font-semibold  bg-primary hover:bg-primary rounded-full  hover:bg-transparent  hover:text-primary border border-primary  hover:border-white cursor-pointer transition-all  py-4 px-6 shadow-xl my-2 ">
+                      Signup Go to pro
+                    </button>
+
+                  </ul>
+
+
+
+                  <!--circle everlay-->
+                  <div
+                    class="absolute left-1/7 top-25 -translate-x-1/4 -z-9 w-[600px] h-[600px] rounded-full bg-white/10">
+
+                  </div>
+                </div>
+
+              </div>
+
+              <!--card 3-->
+              <div class="p-5 rounded-2xl shadow-lg bg-white">
+                <div class="flex flex-col items-center gap-3">
+                  <h6 class=" text-3xl font-semibold">Business</h6>
+
+                  <p class="text-secondary/40  text-center w-70">Have a go and test your superpowers</p>
+
+
+                  <div class="flex items-start">
+                    <span class="text-secondary/40 text-sm font-semibold">$</span>
+                    <span class="text-5xl font-semibold">16</span>
+
+                  </div>
+                </div>
+
+
+                <ul class="flex flex-col items-start  bg-[#F9FAFB] rounded-xl p-5 my-5 mx-4 gap-5">
+                  <li>
+                    <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                          alt=""></span>All the features of pro plan
+                    </p>
+                  </li>
+
+                  <li>
+                    <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                          alt=""></span>Account success Manager
+                    </p>
+                  </li>
+
+                  <li>
+                    <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg" alt=""></span>
+                      Share & CommentsSingle Sign-On (SSO)
+                    </p>
+                  </li>
+
+                  <li>
+                    <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                          alt=""></span>Co-conception pogram
+                    </p>
+
+                  </li>
+
+                  <li>
+                    <p class="flex gap-2"><span class="flex"><img src="/Biccas_Project/icon/Subtract.svg"
+                          alt=""></span>Collaboration-Soon
+                    </p>
+
+                  </li>
+
+
+                  <button
+                    class="w-full   flex text-center justify-center text-white hover:text-primary font-semibold  bg-primary hover:bg-primary rounded-full  hover:bg-transparent  hover:text-primary border border-white  hover:border-primary cursor-pointer transition-all  py-4 px-6 shadow-xl">
+                    Goto Business
+                  </button>
+
+                </ul>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--footer -->
+    <footer class=" bg-[#161C28] ">
+      <section class="container mx-auto p-15">
+        <!--upper-->
+        <div class="flex flex-col lg:flex-row items-center  gap-10 md:gap-20  ">
+          <!--testimonial-->
+          <div class="flex flex-col gap-5 w-full lg:w-1/2 ">
+            <h3 class="text-white font-semibold text-5xl text-center lg:text-start">People are Saying About DoWhith</h3>
+            <p class="text-secondary/100 text-center lg:text-start">Everything you need to accept to payment and grow
+              your money of manage
+              anywhere
+              on planet
+            </p>
+
+            <!-- testi card-->
+            <div class="flex flex-col gap-5">
+              <img src="/Biccas_Project/icon/Group 212.svg" class="w-5" alt="">
+              <p class="text-secondary/100">I am very helped by this E-wallet application , my days are very easy to use
+                this
+                application and its very
+                helpful in my life , even I can pay a short time 😍
+              </p>
+              <span class="text-secondary/100">
+                _ Aria Zinanrio
+              </span>
+            </div>
+
+            <!--image-->
+            <div class="flex items-center gap-3">
+
+              <img src="/Biccas_Project/icon/Ellipse 54.svg" alt=""></li>
+              <img src="/Biccas_Project/icon/Ellipse 55.svg" alt=""></li>
+              <img src="/Biccas_Project/icon/Ellipse 56.svg" alt=""></li>
+              <img src="/Biccas_Project/icon/Ellipse 57.svg" alt=""></li>
+              <img src="/Biccas_Project/icon/Group 215 (1).svg" alt=""></li>
+
+            </div>
+          </div>
+
+          <!-- fream-->
+
+          <form class="p-10 bg-[#222938] flex flex-col gap-5 rounded-xl w-full lg:w-1/2">
+            <!--logo-->
+            <div class=" flex flex-col items-center gap-5 ">
+              <img src=" /Biccas_Project/icon/Group.svg" class="w-15 h-15" alt="">
+              <p class="text-2xl font-semibold text-white">Get Started</p>
+            </div>
+
+            <!-- inputs-->
+            <div class="flex flex-col gap-2">
+              <label for="email" class="text-white ">Email</label>
+              <input type="email" id="email" placeholder="Enter your email"
+                class="w-full rounded-xl bg-white  p-4 text-[#161C28]">
+            </div>
+
+            <!--form Nessage-->
+            <div class="flex flex-col gap-2">
+              <label for="text" class="text-white ">Message</label>
+              <textarea type="text" id="text" placeholder="What are you say?"
+                class="p-4 rounded-xl bg-white   text-form" rows="3">
+              </textarea>
+            </div>
+
+            <!--btn-->
+            <button
+              class=" py-4 px-6 w-full text-white bg-primary font-semibold rounded-xl hover:text-primary border border-primary cursor-pointer hover:bg-transparent hover:bg-white transition-all">
+              Request a Demo
+
+            </button>
+
+            <a href="#" class="text-secondary/40 text-sm ml-auto">or <span
+                class="text-white text-md hover:underline">start free
+                trial</span>
+            </a>
+
+
+
+          </form>
+        </div>
+
+        <!--down-->
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5 mt-20">
+          <div class="relative flex flex-col gap-5 col-span-2">
+            <!--logo-->
+            <a href="#" class=" text-primary text-5xl font-bold  ">Biccas</a>
+            <p class="text-secondary/50 font-semibold w-70">Get started noew try our product</p>
+            <div>
+              <input type="email" placeholder="Please enter your email"
+                class=" rounded-full text-white  p-4 text-secondary border border-secondary  text-white w-full" />
+
+              <button class="cursor-pointer absolute right-1 top-29 bg-primary -translate-y-1 rounded-full p-4">
+                <img src="/Biccas_Project/icon/arrow-right(1) 1.svg" alt="arrow">
+
+              </button>
+
+            </div>
+
+
+          </div>
+
+          <ul class="flex flex-col gap-3  ">
+            <h6 class="text-white font-semibold pb-3"><a href="#Support">Support</a></h6>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#Help center">Help center</a>
+            </li>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#Account information">Account information</a>
+            </li>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#About">About</a>
+            </li>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#Contact us">Contact us</a>
+            </li>
+          </ul>
+
+          <ul class="flex flex-col gap-3  ">
+            <h6 class="text-white font-semibold pb-3"><a href="#Help and Solution">Help and Solution</a></h6>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#Talk to support">Talk to support</a>
+            </li>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#Support docs">Support docs</a>
+            </li>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#System status">System status</a>
+            </li>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#Covid responde">Covid responde</a>
+            </li>
+          </ul>
+
+          <ul class="flex flex-col gap-3  ">
+            <h6 class="text-white font-semibold pb-3"><a href="#Product">Product</a></h6>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#Help center">Update</a>
+            </li>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#Security">Security</a>
+            </li>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#Beta test">Beta test</a>
+            </li>
+            <li class="text-secondary/50 hover:text-white cursor-pointer transition-all hover:underline">
+              <a href="#Pricing product">Pricing product</a>
+            </li>
+          </ul>
+
+
+        </div>
+
+        <!--last down-->
+        <div class="mt-20 flex flex-col lg:flex-row gap-5 items-center justify-bettwen ">
+          <p class="text-white font-semibold text-center lg:text-start">© 2026 It Legend Inc. Copyright and rights
+            reserved</p>
+
+          <div class="flex items-center gap-5">
+            <a href="#" class="text-white font-semibold hover:underline">Terms and Condtions</a>
+            <span class="w-1 h-1 bg-secondary rounded-full"></span>
+            <a href="#" class="text-white font-semibold hover:underline">Privacy Policy</a>
+          </div>
+
+
+        </div>
+
+
+      </section>
+
+
+      <!--linkes-->
+
+
+    </footer>
+
+
+  </main>
+
+
+</body>
+
+<script src="/Biccas_Project/app.js"></script>
+
+
+</html>
